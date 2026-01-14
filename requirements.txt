@@ -1,0 +1,9 @@
+customtkinter
+mss
+numpy
+opencv-python
+pystray
+Pillow
+keyboard
+soundcard
+soundfile
